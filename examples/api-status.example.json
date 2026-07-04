@@ -1,0 +1,29 @@
+{
+  "_comment": "Exemplo da resposta de GET http://localhost:3000/api/status (dados fictícios).",
+  "ok": true,
+  "authenticated": true,
+  "devicesTracked": 2,
+  "deviceState": {
+    "100000001": {
+      "id": 100000001,
+      "name": "Sala",
+      "power": "y",
+      "mode": "cool",
+      "setTemp": 23,
+      "factTemp": 25.0,
+      "wind": "auto",
+      "swing": "n"
+    },
+    "100000002": {
+      "id": 100000002,
+      "name": "Quarto",
+      "power": "n",
+      "mode": "cool",
+      "setTemp": 21,
+      "factTemp": 24.0,
+      "wind": "off",
+      "swing": "n"
+    }
+  },
+  "error": null
+}

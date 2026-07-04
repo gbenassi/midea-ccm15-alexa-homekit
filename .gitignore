@@ -1,0 +1,11 @@
+node_modules/
+.env
+*.log
+.DS_Store
+# Homebridge (estado/pareamento — específico da sua instalação)
+.homebridge/
+persist/
+accessories/
+
+__pycache__/
+*.pyc

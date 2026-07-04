@@ -1,0 +1,30 @@
+{
+  "_comment": "Resumo da configuração da Smart Home Skill (valores sanitizados). Recupere/recrie via ASK CLI ou console. O clientSecret do LWA NÃO é recuperável por API — só é exibido ao criar o Security Profile.",
+
+  "skillId": "amzn1.ask.skill.XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX",
+
+  "manifest": {
+    "apis": {
+      "smartHome": {
+        "endpoint": {
+          "uri": "arn:aws:lambda:us-east-1:SUA_CONTA_AWS:function:midea-alexa-skill"
+        }
+      }
+    },
+    "publishingInformation": {
+      "locales": {
+        "en-US": { "name": "Midea VRF" },
+        "pt-BR": { "name": "Midea VRF" }
+      }
+    }
+  },
+
+  "accountLinking": {
+    "type": "AUTH_CODE",
+    "authorizationUrl": "https://www.amazon.com/ap/oa",
+    "accessTokenUrl": "https://api.amazon.com/auth/o2/token",
+    "clientId": "amzn1.application-oa2-client.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX",
+    "scopes": ["profile"],
+    "accessTokenScheme": "HTTP_BASIC"
+  }
+}

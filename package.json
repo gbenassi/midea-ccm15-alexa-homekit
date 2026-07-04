@@ -1,0 +1,19 @@
+{
+  "name": "midea-vrf-alexa-homekit",
+  "version": "1.0.0",
+  "description": "Ponte para controlar uma central Midea/Carrier VRF (gateway CCM15) via Amazon Alexa e Apple HomeKit, a partir da nuvem aircontrolbase.com",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "bridge": "python3 alexa_bridge.py",
+    "homekit": "node homekit-server.js",
+    "cli": "node cli.js"
+  },
+  "keywords": ["midea", "carrier", "vrf", "ccm15", "alexa", "homekit", "homebridge", "wemo"],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "express": "^5.0.0"
+  }
+}

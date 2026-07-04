@@ -1,0 +1,38 @@
+{
+  "_comment": "Exemplo de ~/.homebridge/config.json. Troque o PIN e o username por valores seus. O script gerar-config-homekit.sh cria este arquivo automaticamente com todas as suas zonas.",
+  "bridge": {
+    "name": "Midea VRF",
+    "username": "0E:AC:DE:A1:B2:C3",
+    "port": 51826,
+    "pin": "031-45-154"
+  },
+  "accessories": [
+    {
+      "accessory": "Thermostat",
+      "name": "Sala",
+      "apiroute": "http://localhost:3001/homekit/DEVICE_ID_1",
+      "temperatureDisplayUnits": 0,
+      "maxTemp": 30,
+      "minTemp": 16,
+      "minStep": 1,
+      "pollInterval": 60,
+      "timeout": 5000,
+      "model": "Midea VRF",
+      "manufacturer": "Carrier / Midea"
+    },
+    {
+      "accessory": "Thermostat",
+      "name": "Quarto",
+      "apiroute": "http://localhost:3001/homekit/DEVICE_ID_2",
+      "temperatureDisplayUnits": 0,
+      "maxTemp": 30,
+      "minTemp": 16,
+      "minStep": 1,
+      "pollInterval": 60,
+      "timeout": 5000,
+      "model": "Midea VRF",
+      "manufacturer": "Carrier / Midea"
+    }
+  ],
+  "platforms": []
+}
